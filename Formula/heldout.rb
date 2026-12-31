@@ -5,23 +5,23 @@ class Heldout < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JayceBordelon/heldout/releases/download/v1.0.0/heldout-darwin-arm64.tar.gz"
-      sha256 "5ff5bfd758ffd3320ab9ee704b1424f2b39bc36fa72d64307c75778c3aed9ccd"
+      url "https://github.com/JayceBordelon/heldout/releases/download/v1.1.0/heldout-darwin-arm64.tar.gz"
+      sha256 "ec40d83995ed5f8a630c59fdd79be367f119c68940412707ccba3f1a967a416d"
     end
     on_intel do
-      url "https://github.com/JayceBordelon/heldout/releases/download/v1.0.0/heldout-darwin-x64.tar.gz"
-      sha256 "6e72b49e6f607da1acb415586957bc1f6840096a5f3a54c087a36b1b4a6cf189"
+      url "https://github.com/JayceBordelon/heldout/releases/download/v1.1.0/heldout-darwin-x64.tar.gz"
+      sha256 "f023e24eb3275347f7194b146a2fa9851c97841c76eb8bc3e641f486403c380f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JayceBordelon/heldout/releases/download/v1.0.0/heldout-linux-arm64.tar.gz"
-      sha256 "bcfd1f4f75055f84ca6de07281aebbc58f78418925c030b05d36d4a7fe69216b"
+      url "https://github.com/JayceBordelon/heldout/releases/download/v1.1.0/heldout-linux-arm64.tar.gz"
+      sha256 "40160aacaeee19f6bc71ab5823264dbf0329c1f22e527ee9613a4bff5c0ae386"
     end
     on_intel do
-      url "https://github.com/JayceBordelon/heldout/releases/download/v1.0.0/heldout-linux-x64.tar.gz"
-      sha256 "88b96b2eb9fb1cd7f2acd5bb87559ea5e5b47c77e4caa9299d6eb184bc6837ea"
+      url "https://github.com/JayceBordelon/heldout/releases/download/v1.1.0/heldout-linux-x64.tar.gz"
+      sha256 "46155f1b4834fcf66736d09288a7bad20db5630082352d7380599372e625816d"
     end
   end
 
